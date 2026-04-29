@@ -1,0 +1,3 @@
+repo git: https://github.com/totiendat5101103024/TTNT_GD_CK_HD3_2
+vercel: ttnt-gd-ck-hd-3-2.vercel.app
+
